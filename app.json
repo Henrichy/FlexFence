@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "FlexFence",
+    "slug": "FlexFence",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/purplelogo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./src/assets/purplelogo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera for selfie verification."
+      }
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "resize",
+      "windowSoftInputMode": "adjustResize",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/purplelogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "CAMERA"
+      ],
+      "package": "com.flexfence.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
